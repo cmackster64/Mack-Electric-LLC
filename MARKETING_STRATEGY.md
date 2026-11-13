@@ -1,68 +1,92 @@
-# Mack Electric LLC — Marketing Strategy
+# Mack Electric LLC: Marketing Strategy
 
-_Working draft. Built from what I know so far: licensed electrician background, solar installation experience at a major regional installer, based in Enfield, NH / Upper Valley. Flag anything below that's off and I'll adjust._
+_Revised 2026-11-13 with the answers below. The first draft assumed a solar-leaning business that might go full-time. That has changed._
 
-## 1. Positioning
+**Decisions locked in**
+- **Stage:** side business. You keep your ReVision job, with no exit date.
+- **Focus:** general electrician (service calls, small remodels, light commercial fit-outs, generators).
+- **Radius:** the Upper Valley, about 30 minutes from Enfield, is the standard area. Farther jobs are taken only when they're big and travel gets billed.
 
-**Who you are:** A licensed electrician with hands-on residential solar installation experience, based in the Upper Valley (NH/VT border — Enfield, Lebanon, Hanover, White River Junction, and out toward Claremont/New London).
+## 1. The real constraint: capacity, not leads
 
-**What makes that different from the average electrician:**
-- Most small residential electrical outfits don't have real solar/PV experience. You do — panel upgrades, service work, and interconnection all read differently to a customer once you've actually put solar on roofs.
-- Growing local demand for EV chargers, panel upgrades to support heat pumps, and solar-ready wiring — all adjacent to your existing skill set.
-- A physics degree plus trade licensing is an unusual, credible combination — useful for anything that needs technical explanation (load calculations, panel capacity, why a customer's proposed setup won't work).
+You have evenings and weekends, and those are already shared with rugby, the gym and friends. So the goal is **not** the most leads. It's **the best jobs to fill a small number of hours.** Every channel below is chosen to:
+- bring in work you can schedule on your own time (not "I need someone in 2 hours" emergencies)
+- push the average ticket up, so fewer jobs bring in the same money
+- stay cheap enough that it costs you nothing when you turn it off during a busy season
 
-**Working tagline direction:** something that signals "electrician who actually understands solar/electrification," not "guy who does outlets." E.g. *"Electrical work for the way homes are changing — panels, EV chargers, solar-ready wiring."*
+**What the books show so far (Sept to Nov 2026):**
 
-## 2. Target customers (in priority order)
+| Job | Type | Ticket |
+|---|---|---|
+| Abracadabra, Woodstock | Commercial fit-out | $4,237 |
+| Park, Thetford | Service call | $485 |
+| Candace, Enfield | Site visit | $120 |
+| Candace, Enfield 2 | Bathroom remodel | open (~$740+) |
 
-1. **Homeowners electrifying their house** — heat pump installs needing panel upgrades, EV charger installs, hot tub/pool wiring. High-intent, decent ticket size, and it's where your solar background is a real edge.
-2. **Solar customers whose installer doesn't do electrical service work** — panel upgrades before or after a solar install, trenching, subpanel work. Possible referral relationship with solar installers who subcontract this out.
-3. **General residential service calls** — the bread-and-butter stuff (troubleshooting, code corrections for real estate transactions, small remodels). Lower margin but builds local reputation and review volume fast.
-4. **Realtors / home inspectors** — a referral channel for pre-sale electrical corrections and inspection-driven repairs. Realtors want one electrician they can call who's reliable and fast.
+The fit-out is about 9 times the service call for comparable effort per hour, and it came from a relationship, not an ad. **Weight everything toward small commercial and remodel/project work, and ration one-off service calls.**
 
-## 3. Constraints to design around
+## 2. Guardrails for working at ReVision at the same time
 
-- You currently have a full-time job. This is either (a) a side/evening-and-weekend operation building toward independence, or (b) a name and structure you're setting up now so it's ready when you go full-time. **The strategy below assumes (a) — a slow-build side operation** — since that matches "long-term goal." Tell me if it's actually closer to launch and I'll compress the timeline.
-- Budget philosophy should mirror your investing philosophy: spend where the return is provable, skip anything that's just brand-building spend with no attribution. Free/cheap channels first; paid ads later once you know your close rate and margin per job.
+These aren't optional. Keeping your day job is what makes this low-risk.
+- **Don't market solar, PV service or storage** under Mack Electric. Don't approach ReVision customers, and don't trade on the ReVision name. Before the first PV-adjacent job (Enphase repairs like Park), check your employment agreement for non-compete or moonlighting terms.
+- **Don't put signage on the work truck.** It's ReVision's vehicle. Signage belongs on your own vehicle, or nowhere for now.
+- **No Mack Electric calls or texts on ReVision time.** Set your Google Business hours and voicemail to say you return calls in the evening.
 
-## 4. Channel plan (roughly in order of dollar-per-lead efficiency)
+## 3. Target customers (priority order)
 
-### Free / near-free, do first
-- **Google Business Profile.** Single highest-leverage thing for a local trade business. Full profile, service area set correctly, photos of actual completed work, and you asking every satisfied customer for a review. This is free and it's what people search first ("electrician near me").
-- **Referral network you already have.** Rugby club, gym community, coworkers, friend group — you said it yourself, it's large and active. A simple "I'm doing electrical side work, send people my way" message to that network, plus a referral incentive (e.g., $50 off for both parties) once you have capacity, is close to zero-cost customer acquisition.
-- **Vehicle signage.** You already have a truck for work. A simple magnetic sign or vinyl decal with name, phone number, and license number turns every job site and gas stop into an ad. One-time cost, essentially free after that.
-- **Local Facebook groups / Front Porch Forum.** Upper Valley towns are heavy Front Porch Forum users — it's one of the most effective hyperlocal channels in NH/VT specifically, more so than generic social media.
+1. **Small commercial and fit-outs.** Cafés, shops, offices and landlords in Lebanon, Hanover, WRJ and Woodstock. Big tickets, often evening or weekend work by choice (businesses don't want you there during open hours), and repeat customers. This is the best fit for a side business.
+2. **Remodel and project work.** Bathrooms, kitchens, basements, panel or service upgrades, heat-pump circuits, EV chargers. Scheduled ahead of time, mid-size tickets.
+3. **Standby generators.** Strong demand in NH/VT outages, ~$1k+ in labor per install, schedulable, and seasonal (sell in fall, install before winter). The GMES contractor account makes the equipment margin workable. A natural specialty without touching solar.
+4. **Service calls.** Only within the 30-minute radius, with the $200 minimum enforced. They're how you collect reviews, not a growth target.
 
-### Low-cost, build once
-- **Simple one-page website.** Services, service area, a few photos, phone number, and a contact form. Doesn't need to be fancy — it needs to load fast, rank for "[town] electrician," and make it trivially easy to call or text you. This repo can hold that site.
-- **Local SEO basics.** NAP consistency (name/address/phone identical everywhere), listing on Yelp/Angi/Nextdoor/Thumbtack (pick 1–2, not all — trade platforms take a cut or charge for leads, so treat them as an experiment with a tracked cost-per-lead, not a default).
+**Contractors and property managers** feed #1 and #2: general contractors, remodelers and landlords who need a reliable electrician they can book a week out. One good GC can fill your available hours alone.
 
-### Relationship-based, ongoing
-- **Realtor and home inspector relationships.** A handful of local agents who need a responsive electrician for pre-sale punch lists is a durable, repeatable lead source. Worth a few direct introductions once you have bandwidth for quick-turnaround jobs.
-- **Solar installer relationships.** Given your ReVision background, you likely already know who else does resi solar in the Upper Valley. Panel-upgrade and interconnection subcontract work from installers who don't want to do that piece themselves could be a strong, low-marketing-cost lead source.
+## 4. Channel plan
 
-### Skip for now
-- Paid social/search ads — hold until you have a known close rate and profit-per-job, otherwise you're guessing with money instead of investing it.
-- Print/radio — low ROI for a trade business at this stage, doesn't match your channels-that-are-actually-trackable preference.
+### Do now (free)
+- **Google Business Profile.** Set it up as a service-area business covering Enfield, Lebanon, Hanover, WRJ, Canaan, Grantham and Plainfield. Post photos of real jobs (Abracadabra first). Ask for a review after every paid job. List your services as: commercial fit-outs, remodels, panel upgrades, generators, EV chargers.
+- **Your own network.** Rugby, gym, friends. Send one direct message: "I do licensed electrical work on the side — remodels, panel upgrades, generators, small commercial. Send people my way." Your network is large, so this alone may fill your capacity.
+- **Abracadabra as a reference.** Ask the owner for a review, a photo you can use, and an intro to other business owners they know. One commercial customer recommending you to another is your highest-value channel.
 
-## 5. 90-day starting plan
+### Build once (low cost)
+- **A one-page website** in this repo. Services, coverage area, photos, call or text, and a "request a quote" form that asks for job type and timeline. Use the form to sort leads before you spend time on a call.
+- **Front Porch Forum.** One post per town, every few months, with a photo of finished work. Stop posting when you're booked up.
 
-| Weeks | Action |
+### Relationships (ongoing, a few a quarter)
+- **2–3 general contractors or remodelers** and **1–2 property managers** in the Upper Valley. Contractors at GMES are an easy introduction since you're already at the counter.
+- **Business owners** through Abracadabra-type referrals.
+
+### Skip
+- **Paid ads, Thumbtack, Angi:** they produce the fast, low-value service-call leads you don't have the hours for.
+- **Truck signage:** see guardrails.
+- **Solar positioning of any kind:** see guardrails.
+
+## 5. Pricing rules that do the marketing for you
+
+- **$90/hr, $200 minimum** (already set). Keep both. The minimum filters out small calls automatically.
+- **Within ~30 min:** standard rates, travel included or at $20 per trip.
+- **Beyond 30 min:** take it only if the job is about $1,500 or more or likely to lead to repeat work. Bill travel time, and say so in the quote up front.
+- **Evening or weekend work for commercial customers** costs them nothing extra: it's your normal schedule, and businesses value it. Use it as a selling point instead of a surcharge.
+
+## 6. 90-day plan (mid-Nov to mid-Feb)
+
+| When | Action |
 |---|---|
-| 1–2 | Claim/optimize Google Business Profile, order truck decal, set up NAP-consistent listing info |
-| 3–4 | Build one-page site (can live in this repo), post to Front Porch Forum for your towns |
-| 5–8 | Message your personal/rugby/gym network directly, do first side jobs, collect reviews aggressively after each one |
-| 9–12 | Reach out to 3–5 local realtors and 1–2 solar installers about referral relationships; review Google Business insights + word-of-mouth conversion to decide if a paid trade-platform listing is worth testing |
+| Nov | Google Business Profile live. Abracadabra review and photos. Network message sent. Generator quote out 11/20. |
+| Dec | One-page site live. First Front Porch Forum posts. Introduce yourself to 2 contractors at GMES. |
+| Jan | Follow up with contractors and property managers. Push generator installs for late-winter and spring outages. |
+| Feb | Review: hours worked, revenue per hour by job type, where each lead came from. Drop whatever didn't pay off. |
 
-## 6. What to track
+## 7. What to track (in the Job Log)
 
-- Leads by source (ask every customer "how'd you find me" — costs nothing, tells you where to double down)
-- Close rate and average ticket by job type
-- Google review count/rating over time
-- Repeat/referral rate — the number that tells you if word-of-mouth is actually compounding
+Add one **"Lead source"** column to the Jobs tab. With that, the log already shows:
+- **Revenue per hour by job type.** This is the number that matters with capped hours.
+- **Lead source to closed job.** It tells you which channels deserve your time.
+- **Review count.** Check it monthly on Google Business Profile.
+- **Repeat or referral share.** If it's over 50%, stop spending effort on new channels.
 
-## Open questions for you
+## Open items
 
-- Is this active now (side jobs already happening) or pre-launch (LLC set up, not yet taking customers)? Changes the timeline above a lot.
-- Is the long-term plan full residential service electrician, solar-leaning specialist, or both — worth deciding early since it changes which of the channels above to weight.
-- Service radius — just Enfield/Lebanon/Hanover, or wider Upper Valley?
+- Check your ReVision employment agreement for moonlighting or non-compete terms, especially anything about PV service work.
+- Decide whether generators become a named specialty after the 11/20 quote shows margin and install time.
+- Confirm your business insurance (general liability) covers commercial jobs before pursuing more of them.
